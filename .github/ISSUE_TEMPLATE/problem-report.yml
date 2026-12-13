@@ -1,0 +1,45 @@
+name: Report a problem
+description: Something in Minztobia does not work as expected.
+title: "[Problem] "
+labels: [bug, triage, user-report]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. This page is public, so leave out passwords, keys and private file names.
+  - type: dropdown
+    id: device
+    attributes:
+      label: Where did it happen?
+      options:
+        - Windows app
+        - Android app
+        - Installer or update
+        - Download page
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Minztobia version
+      placeholder: "1.0.87"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you expected, and what you saw instead. Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: |
+        1. Open Minztobia
+        2. Click ...
+        3. ...
+  - type: textarea
+    id: error
+    attributes:
+      label: Error message
+      description: Copy any error text here, or drag in a screenshot of it.
